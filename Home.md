@@ -1,101 +1,107 @@
-# PixelCraft Wiki
+# PixelCraft
 
-欢迎来到 **PixelCraft** 的项目 Wiki。
+**A powerful desktop pixel art converter and editor**
 
-PixelCraft 是一款基于 **Tauri 2 + React + Rust** 构建的跨平台桌面像素画转换与编辑器，目标是帮助用户将普通图片快速转换为像素画，并在桌面端完成精细编辑、保存工程与导出成品。
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.5-blue.svg)](https://www.typescriptlang.org/)
+[![Rust](https://img.shields.io/badge/Rust-1.70+-orange.svg)](https://www.rust-lang.org/)
+[![Tauri](https://img.shields.io/badge/Tauri-2.1-24C8DB.svg)](https://tauri.app/)
+[![React](https://img.shields.io/badge/React-18.3-61DAFB.svg)](https://reactjs.org/)
 
-> 当前功能与开发进度请以仓库主分支、Release 页面和 Issues 为准。
+![PixelCraft Screenshot](../docs/screenshots/screenshot-main.png)
 
----
-
-## 项目简介
-
-PixelCraft 专注于以下核心能力：
-
-- 将本地 JPG / PNG 图片转换为像素画
-- 支持自定义分辨率、画布大小、颜色数量等参数
-- 提供像素级编辑能力，例如画笔、橡皮、吸管、油漆桶等
-- 支持项目文件保存与恢复
-- 支持导出 PNG / JPG
+**Convert images to pixel art and edit them with professional tools**
 
 ---
 
-## 核心特性
+## About
 
-### 图片转像素画
-- 支持 JPG 和 PNG 格式
-- 可调目标分辨率
-- 可调色板颜色数量
-- 支持抖动算法
-- 支持最近邻缩放
+PixelCraft is a modern, cross-platform desktop application that transforms regular images into pixel art and provides a comprehensive editing suite. Built with Tauri 2, React, and Rust, it combines the power of native performance with a beautiful, responsive user interface.
 
-### 像素编辑器
-- 画笔工具
-- 橡皮工具
-- 吸管工具
-- 油漆桶工具
-- 框选工具
-- 镜像绘制模式
+### Why PixelCraft?
 
-### 项目管理
-- 保存为 `.pixproj` 工程文件
-- 重新打开历史工程
-- 最近项目列表
-- 未保存更改提示
+- **🖼️ High-Quality Conversion**: Advanced algorithms for color quantization and dithering
+- **🖌️ Full-Featured Editor**: Professional pixel art editing tools
+- **💾 Project Management**: Save and load your work as `.pixproj` files
+- **🌍 Cross-Platform**: Works on Windows, macOS, and Linux
+- **⚡ Native Performance**: Built with Rust for fast image processing
+- **🎨 Modern UI**: Clean, intuitive interface with dark/light themes
 
-### 导出能力
-- 导出 PNG（支持透明背景）
-- 导出 JPG（支持质量控制）
-- 自定义导出尺寸
-- 导出前预览
+## Features
+
+### Core Functionality
+
+- **🖼️ Image to Pixel Art Conversion**
+  - Support for JPG and PNG formats
+  - Customizable resolution (width × height)
+  - Color palette quantization (2-256 colors)
+  - Floyd-Steinberg error diffusion dithering
+  - Nearest-neighbor resizing algorithm
+
+- **🎨 Advanced Pixel Editor**
+  - **Brush Tool**: Paint pixels with customizable size
+  - **Eraser Tool**: Remove pixels with precision
+  - **Eyedropper Tool**: Pick colors from the canvas
+  - **Paint Bucket Tool**: Fill areas with flood fill algorithm
+  - **Selection Tool**: Select and manipulate pixel regions
+  - **Mirror Drawing**: Horizontal and vertical mirror modes
+
+- **💾 Project Management**
+  - Save projects as `.pixproj` files
+  - Load and restore previous work
+  - Recent projects list
+  - Unsaved changes indicator
+  - File association support (double-click to open)
+
+- **📤 Export Options**
+  - Export as PNG (with transparency support)
+  - Export as JPG (with quality control)
+  - Custom export sizes
+  - Preview before export
+
+### User Experience
+
+- **🌓 Theme Support**: Dark and light themes with system preference detection
+- **⌨️ Customizable Shortcuts**: Fully customizable keyboard shortcuts
+- **🌍 Internationalization**: English and Chinese (Simplified) support
+- **📐 Window State Memory**: Automatically saves and restores window position and size
+- **🖱️ Drag & Drop**: Drag image files directly into the application
+- **📝 Command Line Support**: Open files via command line arguments
+- **💬 Toast Notifications**: User-friendly feedback system
+- **📊 Status Bar**: Real-time information display
+
+### Desktop Integration
+
+- **📁 File Association**: Double-click `.pixproj` files to open
+- **📝 Command Line**: Open files from terminal/command prompt
+- **🪟 Window Management**: Remember window state across sessions
+
+## Screenshots
+
+### Main Interface
+![Main Interface](../docs/screenshots/screenshot-main.png)
+
+### Editor View
+![Editor View](../docs/screenshots/screenshot-editor.png)
+
+### Export Dialog
+![Export Dialog](../docs/screenshots/screenshot-export.png)
+
+## Quick Links
+
+- 📦 [Installation Guide](Installation)
+- 🚀 [Getting Started](Getting-Started)
+- ⌨️ [Keyboard Shortcuts](Keyboard-Shortcuts)
+- 🛠️ [Development Guide](Development)
+- 🔨 [Building Guide](Building)
+- 🤝 [Contributing](Contributing)
+
+## Resources
+
+- **GitHub Repository**: [PixelCraft](https://github.com/Huangjp0915/PixelCraft)
+- **Issues**: [Report a Bug](https://github.com/Huangjp0915/PixelCraft/issues)
+- **Releases**: [Download Latest](https://github.com/Huangjp0915/PixelCraft/releases)
 
 ---
 
-## 技术栈
-
-### 前端
-- React
-- TypeScript
-- Vite
-- Konva
-- React Konva
-- Zustand
-
-### 后端
-- Rust
-- Tauri 2
-- image
-- color_quant
-- serde
-
----
-
-## 快速入口
-
-- [[Installation-and-Setup|安装与环境配置]]
-- [[User-Guide|用户使用指南]]
-- [[Keyboard-Shortcuts|快捷键说明]]
-- [[Development-Guide|开发指南]]
-- [[Project-Structure|项目结构]]
-- [[FAQ|常见问题]]
-- [[Roadmap|开发路线图]]
-- [[Contributing|贡献指南]]
-
----
-
-## 仓库链接
-
-- GitHub: [Huangjp0915/PixelCraft](https://github.com/Huangjp0915/PixelCraft)
-- Issues: [问题反馈](https://github.com/Huangjp0915/PixelCraft/issues)
-- Releases: [版本发布](https://github.com/Huangjp0915/PixelCraft/releases)
-
----
-
-## 适合谁使用
-
-PixelCraft 适合以下用户：
-
-- 想把普通图片快速转换为像素风格的创作者
-- 想在本地桌面环境中编辑像素画的开发者或设计者
-- 想寻找 Tauri + React + Rust 实战项目的学习者
-- 需要可保存工程、可导出成品的像素画工具用户
+**Made with ❤️ by PixelCraft Team**
